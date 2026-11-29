@@ -1,0 +1,11 @@
+{
+  "name": "exp-12-mern-app",
+  "version": "1.0.0",
+  "description": "Beginner MERN full-stack task application",
+  "scripts": { "start": "node server/server.js", "dev": "node server/server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
