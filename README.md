@@ -6,15 +6,15 @@ Beginner-friendly web development practical experiments by **Daksh Joshi**.
 
 | Experiment | Topic | Project |
 |---|---|---|
-| 1 | GitHub repository, branches, commits, merge and Pages | [Open](./Exp-1/) |
-| 2 | Personal portfolio using HTML and CSS | [Open](./Exp-2/) |
-| 3 | Dynamic to-do list using JavaScript and DOM | [Open](./Exp-3/) |
-| 4 | SEO and accessibility with semantic HTML and meta tags | [Open](./Exp-4/) |
-| 5 | Weather app using Fetch API and Open-Meteo | [Open](./Exp-5/) |
-| 6 | Responsive blog using media queries and Bootstrap | [Open](./Exp-6/) |
-| 7 | React single-page notes application | [Open](./Exp-7/) |
-| 8 | Node.js and Express book REST API with CRUD | [Guide](./Exp-8/README.md) |
-| 9 | User authentication with Express, MongoDB, bcrypt and JWT | [Guide](./Exp-9/README.md) |
+| 1 | GitHub repository, branches, commits, merge and Pages | [Open](./Exp-01/) |
+| 2 | Personal portfolio using HTML and CSS | [Open](./Exp-02/) |
+| 3 | Dynamic to-do list using JavaScript and DOM | [Open](./Exp-03/) |
+| 4 | SEO and accessibility with semantic HTML and meta tags | [Open](./Exp-04/) |
+| 5 | Weather app using Fetch API and Open-Meteo | [Open](./Exp-05/) |
+| 6 | Responsive blog using media queries and Bootstrap | [Open](./Exp-06/) |
+| 7 | React single-page notes application | [Open](./Exp-07/) |
+| 8 | Node.js and Express book REST API with CRUD | [Guide](./Exp-08/README.md) |
+| 9 | User authentication with Express, MongoDB, bcrypt and JWT | [Guide](./Exp-09/README.md) |
 | 10 | Static and dynamic website deployment guide | [Open](./Exp-10/) |
 | 11 | Website optimization: caching, minification and lazy loading | [Open](./Exp-11/) |
 | 12 | MERN full-stack task manager | [Guide](./Exp-12/README.md) |
