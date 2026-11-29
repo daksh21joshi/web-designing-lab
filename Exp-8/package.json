@@ -1,0 +1,12 @@
+{
+  "name": "exp-8-book-api",
+  "version": "1.0.0",
+  "description": "Beginner REST API for managing a book collection",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
