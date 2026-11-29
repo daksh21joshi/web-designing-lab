@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Experiment 10 | Deployment Guide</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Website Deployment Guide</h1><p>Experiment 10 · Static and dynamic website hosting</p></header>
+<main>
+<section><h2>1. Deploy a Static Website on Netlify</h2><ol><li>Push your website code to a GitHub repository.</li><li>Sign in to Netlify and choose Add new site → Import an existing project.</li><li>Connect GitHub and select the repository.</li><li>For a plain HTML/CSS website, leave the build command empty and set the publish directory to the website folder or repository root.</li><li>Click Deploy. Netlify provides a public website URL.</li></ol><p><a href="https://docs.netlify.com/">Netlify documentation</a></p></section>
+<section><h2>2. Deploy a Dynamic Website</h2><p>A Node.js and Express application needs a server runtime. It cannot run only as static GitHub Pages files.</p><ol><li>Prepare the Node.js project with a start script in package.json.</li><li>Store database URLs and secrets in the hosting provider's environment variables.</li><li>Choose a Node.js hosting service such as an AWS application hosting service.</li><li>Connect the GitHub repository, select the backend folder and configure the start command.</li><li>Deploy and test the API endpoints using a browser or Postman.</li></ol><p><a href="https://docs.aws.amazon.com/">AWS documentation</a></p></section>
+<section><h2>3. Static vs Dynamic Hosting</h2><p>Static hosting serves HTML, CSS, JavaScript and images. Dynamic hosting runs server-side code such as Node.js and can connect to a database.</p></section>
+</main><footer>Created by Daksh Joshi · Web Designing Lab</footer>
+</body></html>
